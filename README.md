@@ -1,4 +1,4 @@
-# Hey, I'm Harsh Sinha 👋
+# Hey, I'm Harsh 👋
 
 I build web apps, AI tools, and 3D simulations. I especially like turning everyday hardware into creative tools. With a webcam, you can [draw in the air](https://harsh-052005.github.io/airdraw/) or [pick a color from the room](https://harsh-052005.github.io/chroma/).
 
