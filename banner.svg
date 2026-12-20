@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 272" width="1000" height="272" role="img" aria-label="Harsh — web, AI and 3D">
+<style>
+text{font-family:monospace;font-weight:bold}
+@media(prefers-reduced-motion:no-preference){
+.spark{animation:pulse 2s infinite alternate}
+.late{animation-delay:-1.4s}
+@keyframes pulse{to{opacity:.22}}
+}
+</style>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#443767"/></pattern>
+<path id="star" d="M-3-13h6v8h3v2h7v6H6v2H3v8h-6V5h-3V3h-7v-6h7v-2h3Z"/>
+</defs>
+<rect width="1000" height="272" rx="20" fill="#151027"/>
+<rect width="1000" height="272" rx="20" fill="url(#dots)"/>
+<g fill="#ceff59">
+<rect x="50" y="40" width="192" height="32" rx="5"/>
+<text x="65" y="62" fill="#151027" font-size="18">@harsh-052005</text>
+<use xlink:href="#star" class="spark" x="655" y="70"/>
+<use xlink:href="#star" class="spark late" x="945" y="182"/>
+</g>
+<text x="47" y="169" font-size="90" letter-spacing="-5" fill="#8850df">Harsh.exe</text>
+<text x="43" y="163" font-size="90" letter-spacing="-5" fill="#faf5ff">Harsh.exe</text>
+<text x="51" y="224" font-size="23" fill="#ceff59">web dev  /  AI + ML  /  3D graphics</text>
+<g fill="#ff91ca" class="spark late"><use xlink:href="#star" x="695" y="198"/><use xlink:href="#star" x="919" y="48"/></g>
+<!-- Headphone cat -->
+<g transform="translate(718 33) scale(8)">
+<path fill="#ac8aff" d="M2 17V8h1V6h2V4h2V2h3V1h7v1h3v2h2v2h2v2h1v9h-2V9h-1V7h-2V5h-3V4h-7v1H7v2H5v2H4v8Z"/>
+<path fill="#eee5ff" d="M5 20V6h2v1h2v2h2v1h5V9h2V7h2V6h2v14h-2v2H7v-2Z"/>
+<path fill="#ff91ca" d="M6 9h1v1h1v1h1v1H6Zm15 0h-1v1h-1v1h-1v1h3ZM7 17h3v1H7Zm10 0h3v1h-3Z"/>
+<path fill="#151027" d="M9 14h2v3H9Zm7 0h2v3h-2Zm-5 4h2v-1h1v1h2v1h-2v-1h-1v1h-2Z"/>
+<path fill="#ceff59" d="M1 13h4v8H1zm21 0h4v8h-4Z"/>
+<path fill="#905bea" d="M0 15h2v5H0zm25 0h2v5h-2ZM6 23h15v2H6Z"/>
+<path fill="#ceff59" d="M9 23h9v1H9Z"/>
+</g>
+</svg>

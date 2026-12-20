@@ -1,33 +1,38 @@
-# Hey, I'm Harsh 👋
+![Harsh • Web development, AI and 3D graphics](./banner.svg)
 
-I build web apps, AI tools, and 3D simulations. I especially like turning everyday hardware into creative tools. With a webcam, you can [draw in the air](https://harsh-052005.github.io/airdraw/) or [pick a color from the room](https://harsh-052005.github.io/chroma/).
+<p align="center">
+  <strong>Give me a webcam and I’ll turn it into a paintbrush. 🎨</strong><br>
+  B.Tech CSE @ Bennett University · Class of 2028 · Greater Noida, India
+</p>
 
-I'm studying **B.Tech in Computer Science Engineering** at **Bennett University** in Greater Noida, India (2024–2028).
+<p align="center">
+  <a href="https://www.linkedin.com/in/harsh-gr82005/"><b>LinkedIn</b></a> ✦
+  <a href="mailto:harsh.2006.05@gmail.com"><b>Email me</b></a> ✦
+  <a href="https://github.com/harsh-052005?tab=repositories"><b>All repos</b></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/harsh-gr82005/) · [harsh.2006.05@gmail.com](mailto:harsh.2006.05@gmail.com)
+## 🕹️ Pick your side quest
 
-## Featured projects
+| | Built by me | Play it |
+| :---: | :--- | :--- |
+| 🎧 | **[GitAura](https://github.com/harsh-052005/gitaura)** · Find your developer persona and compare coding habits with a friend. | [Find my aura ↗](https://harsh-052005.github.io/gitaura/) |
+| ✌️ | **[AirDraw](https://github.com/harsh-052005/airdraw)** · Pinch to draw in midair. Your camera feed stays on your device. | [Start drawing ↗](https://harsh-052005.github.io/airdraw/) |
+| 🌈 | **[Chroma](https://github.com/harsh-052005/chroma)** · Steal a color palette from your room with your webcam. | [Grab colors ↗](https://harsh-052005.github.io/chroma/) |
+| 👾 | **[QR Studio](https://github.com/harsh-052005/qr-studio)** · Give a QR code a makeover and export it for the web or print. | [Make a QR ↗](https://harsh-052005.github.io/qr-studio/) |
 
-| Project | What you can do |
-| --- | --- |
-| [**GitAura**](https://github.com/harsh-052005/gitaura) | Explore coding patterns across public repos, compare GitHub profiles, and build a personal checklist. [Try GitAura ↗](https://harsh-052005.github.io/gitaura/) |
-| [**AirDraw**](https://github.com/harsh-052005/airdraw) | Pinch your fingers to draw, release to lift the pen, then export a transparent PNG. Camera processing stays in your browser. [Try AirDraw ↗](https://harsh-052005.github.io/airdraw/) |
-| [**DocuMind**](https://github.com/harsh-052005/documind-rag) | Ask questions across documents, images, and voice memos. Check each answer against quotes from the original sources. |
-| [**Nexus Zero**](https://github.com/harsh-052005/Nexus-Zero) | Pilot a spacecraft in six degrees of freedom, track enemies on radar, and hear engine and laser sounds generated in real time. |
+## 🧪 Down the rabbit hole
 
-### More browser tools
+- **[DocuMind](https://github.com/harsh-052005/documind-rag)** → Ask questions about your notes, images, and voice memos. Get answers with receipts, right down to the quote.
+- **[Nexus Zero](https://github.com/harsh-052005/Nexus-Zero)** → A 3D space combat sim where even the engine hum and laser blasts are generated in real time.
+- **[Pixelate](https://github.com/harsh-052005/Pixelate)** → Turn your camera roll into retro pixel art, one photo at a time.
 
-- [**Chroma**](https://github.com/harsh-052005/chroma) · [Scan a color](https://harsh-052005.github.io/chroma/) with your webcam and save a palette in HEX, RGB, or HSL.
-- [**QR Studio**](https://github.com/harsh-052005/qr-studio) · [Design a branded QR code](https://harsh-052005.github.io/qr-studio/) and export it as PNG, SVG, or PDF.
-- [**Pixelate**](https://github.com/harsh-052005/Pixelate) · Turn a photo into pixel art.
+## ⚡ My loadout
 
-## What I work with
+**Interfaces**　`TypeScript` `React` `Next.js` `Three.js` `Web Audio API`<br>
+**Backend**　`Python` `FastAPI` `Flask` `PostgreSQL` `Docker`<br>
+**AI & data**　`PyTorch` `scikit-learn` `pandas` `NumPy`
 
-- **Web & graphics** · TypeScript, JavaScript, React, Next.js, Three.js, Web Audio API
-- **Backend & data** · Python, FastAPI, Flask, PostgreSQL, SQLite, Docker
-- **Machine learning** · PyTorch, scikit-learn, pandas, NumPy, local embeddings
+## 🏆 Hackathon highlights
 
-## Hackathons
-
-- **Top 10** at Hackaccino 2.0 (2025)
-- **14th out of 600+ teams** in Bennett University's internal round of the Smart India Hackathon
+**Top 10** · Hackaccino 2.0 (2025)<br>
+**14th out of 600+ teams** · Smart India Hackathon, Bennett University internal round
